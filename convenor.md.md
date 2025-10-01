@@ -12,111 +12,99 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 > |---------------------|--------------------|
 > | `<document number>` | `<document title>` |
 
-    !!! note
-        The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
+> **Note:** The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
 
-!!! example "New work item and NP ballot"
-    ISO/TC 204 resolves to create the following Work Item and send it to NP ballot:
+> **Example:** New work item and NP ballot
+> ISO/TC 204 resolves to create the following Work Item and send it to NP ballot:
+> | Ref                 | Title              |
+> |---------------------|--------------------|
+> | `<document number>` | `<document title>` |
 
-    | Ref                 | Title              |
-    |---------------------|--------------------|
-    | `<document number>` | `<document title>` |
+> **Note:** The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
 
-    !!! note
-        The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
+> **Example:** NP ballot for existing PWI
+> ISO/TC 204 resolves to send the following Preliminary Work Item to NP ballot:
+> | Ref                 | Title              |
+> |---------------------|--------------------|
+> | `<document number>` | `<document title>` |
 
-!!! example "NP ballot for existing PWI"
-    ISO/TC 204 resolves to send the following Preliminary Work Item to NP ballot:
+> **Example:** Withdraw an existing PWI
+> ISO/TC 204 resolves to delete the following Preliminary Work Item:
+> | Ref                 | Title              |
+> |---------------------|--------------------|
+> | `<document number>` | `<document title>` |
 
-    | Ref                 | Title              |
-    |---------------------|--------------------|
-    | `<document number>` | `<document title>` |
+> **Example:** Start an amendment to a published document
+> [ISO/TC 204 notes: `<any justification>`]
+>
+> ISO/TC 204 resolves to create an amendment fpr the following document:
+> | Ref                 | Title              |
+> |---------------------|--------------------|
+> | `<document number>` | `<document title>` |
+>
+> Whilst noting the following elements:
+>
+> - [`<development will be made under Vienna Agreement with ISO lead>`]
+> - [`<registration stage: e.g., 20.00>`]
+> - Timeframe: `<timeframe>`
+> - Project leader: `<project leader>` (`<member body>`)
 
-!!! example "Withdraw an existing PWI"
-    ISO/TC 204 resolves to delete the following Preliminary Work Item:
+> **Example:** Start an update to a published document
+> [ISO/TC 204 notes: `<any of the following or similar justification>`
+>
+> - the result of the systematic review of `<document number>` (cf. N `<N number of the results document>`)
+> - the recommendation of its WG `<WG number>` to revise `<document number>`
+> - the recommendation of its WG `<WG number>` to convert `<document number>` to an IS]
+>
+> ISO/TC 204 resolves to revise the following document:
+> 
+> | Ref                 | Title              |
+> |---------------------|--------------------|
+> | `<document number>` | `<document title>` |
+>
+>    Whilst noting the following elements:
+>
+> - `<conformation/revision>` of the title
+> - `<conformation/revision>` of the scope
+> - [`<development will be made under Vienna Agreement with ISO lead>`]
+> - [`<registration at stage e.g., 20.00>`]
+> - Timeframe: `<timeframe>`
+> - Project leader: `<project leader>` (`<member body>`)
 
-    | Ref                 | Title              |
-    |---------------------|--------------------|
-    | `<document number>` | `<document title>` |
+> **Example:** Reaffirm a published document
+> ISO/TC 204 notes:
+> - the result of the systematic review of `<document number>` (cf. N `<N number of the results document>`)
+>
+> ISO/TC 204 resolves to confirm the following document:
+> | Ref                 | Title              |
+> |---------------------|--------------------|
+> | `<document number>` | `<document title>` |
 
-!!! example "Start an amendment to a published document"
-    [ISO/TC 204 notes: `<any justification>`]
-
-    ISO/TC 204 resolves to create an amendment fpr the following document:
-    
-    | Ref                 | Title              |
-    |---------------------|--------------------|
-    | `<document number>` | `<document title>` |
-
-    Whilst noting the following elements:
-
-    - [`<development will be made under Vienna Agreement with ISO lead>`]
-    - [`<registration stage: e.g., 20.00>`]
-    - Timeframe: `<timeframe>`
-    - Project leader: `<project leader>` (`<member body>`)
-
-!!! example "Start an update to a published document"
-    [ISO/TC 204 notes: `<any of the following or similar justification>`
-
-    - the result of the systematic review of `<document number>` (cf. N `<N number of the results document>`)
-    - the recommendation of its WG `<WG number>` to revise `<document number>`
-    - the recommendation of its WG `<WG number>` to convert `<document number>` to an IS]
-
-    ISO/TC 204 resolves to revise the following document:
-    
-    | Ref                 | Title              |
-    |---------------------|--------------------|
-    | `<document number>` | `<document title>` |
-
-    Whilst noting the following elements:
-
-    - `<conformation/revision>` of the title
-    - `<conformation/revision>` of the scope
-    - [`<development will be made under Vienna Agreement with ISO lead>`]
-    - [`<registration at stage e.g., 20.00>`]
-    - Timeframe: `<timeframe>`
-    - Project leader: `<project leader>` (`<member body>`)
-
-!!! example "Reaffirm a published document"
-    ISO/TC 204 notes:
-
-    - the result of the systematic review of `<document number>` (cf. N `<N number of the results document>`)
-
-    ISO/TC 204 resolves to confirm the following document:
-    
-    | Ref                 | Title              |
-    |---------------------|--------------------|
-    | `<document number>` | `<document title>` |
-
-!!! example "Withdrawing a document"
-    ISO/TC 204 notes: `<the justification>`
-
-    ISO/TC 204 resolves to ask ISO/CS to launch a withdrawal ballot for the following documents:
-
-    | Ref                 | Title              |
-    |---------------------|--------------------|
-    | `<document number>` | `<document title>` |
+> **Example:** Withdrawing a document
+> ISO/TC 204 notes: `<the justification>`
+>
+> ISO/TC 204 resolves to ask ISO/CS to launch a withdrawal ballot for the following documents:
+> | Ref                 | Title              |
+> |---------------------|--------------------|
+> | `<document number>` | `<document title>` |
 
 ## Other resolutions
 
-!!! example "Establish a liaison officer"
-    ISO/TC 204 resolves to appoint `<liaison officer>` (`<member body>`) as its liaison officer to `<liaison group number>` `<liaison group title>`.
+> **Example:** Establish a liaison officer
+> ISO/TC 204 resolves to appoint `<liaison officer>` (`<member body>`) as its liaison officer to `<liaison group number>` `<liaison group title>`.
 
-!!! example "Change name of WG"
-    ISO/TC 204 resolves to change the title of its WG `<WG number>` as follows:
+> **Example:** Change name of WG
+> ISO/TC 204 resolves to change the title of its WG `<WG number>` as follows:
+> | Old Title | `<WG number>`  |
+> |-----------|----------------|
+> | New Title | `<WG title>`   |
 
-    | Old Title | `<WG number>`  |
-    |-----------|----------------|
-    | New Title | `<WG title>`   |
-
-!!! example "Re-appoint convenors"
-    ISO/TC 204 notes:
-
-    - the requirements of the ISO/IEC directives concerning the appointment of working group convenors;
-    - the endorsement and recommendation of each respective national standardisation bodies for the relevant convenors listed below;
-
-    ISO/TC 204 resolves to re-appoint the following convenors for terms running to `<date>`:
-
-    | Individual        | NSB             |Group             |
-    |-------------------|-----------------|------------------|
-    | `<convenor name>` | `<member body>` | WG `<WG number>` |
+> **Example:** Re-appoint convenors
+> ISO/TC 204 notes:
+> - the requirements of the ISO/IEC directives concerning the appointment of working group convenors;
+> - the endorsement and recommendation of each respective national standardisation bodies for the relevant convenors listed below;
+>
+> ISO/TC 204 resolves to re-appoint the following convenors for terms running to `<date>`:
+> | Individual        | NSB             |Group             |
+> |-------------------|-----------------|------------------|
+> | `<convenor name>` | `<member body>` | WG `<WG number>` |
