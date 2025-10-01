@@ -4,15 +4,13 @@
 
 Most resolutions within ISO/TC 204 are proposed by WG convenors in order to launch, advance, or maintain official ISO documents. The following examples provide templates for preparing these resolutions and provides guidance on when resolutions are needed versus merely providing status updates to the plenary.
 
-!!! note
-    In the following examples, the tables may list multiple documents as a part of a single resolution. When this occurs, the resolution should ensure that any supplemental information (e.g., timeframe) is properly shown for each document.
+> **Note:** In the following examples, the tables may list multiple documents as a part of a single resolution. When this occurs, the resolution should ensure that any supplemental information (e.g., timeframe) is properly shown for each document.
 
-!!! example "New preliminary work item"
-    ISO/TC 204 resolves to create the following Preliminary Work Item:
-
-    | Ref                 | Title              |
-    |---------------------|--------------------|
-    | `<document number>` | `<document title>` |
+> **Example:** New preliminary work item
+> ISO/TC 204 resolves to create the following Preliminary Work Item:
+> | Ref                 | Title              |
+> |---------------------|--------------------|
+> | `<document number>` | `<document title>` |
 
     !!! note
         The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
