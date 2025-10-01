@@ -1,5 +1,3 @@
-# Guide for Convenors
-
 ## Resolution Templates
 
 Most resolutions within ISO/TC 204 are proposed by WG convenors in order to launch, advance, or maintain official ISO documents. The following examples provide templates for preparing these resolutions and provides guidance on when resolutions are needed versus merely providing status updates to the plenary.
