@@ -6,7 +6,8 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 
 > **Note:** In the following examples, the tables may list multiple documents as a part of a single resolution. When this occurs, the resolution should ensure that any supplemental information (e.g., timeframe) is properly shown for each document.
 
-> **Example:** New preliminary work item
+### New preliminary work item
+
 > ISO/TC 204 resolves to create the following Preliminary Work Item:
 > | Ref                 | Title              |
 > |---------------------|--------------------|
@@ -14,7 +15,8 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 
 > **Note:** The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
 
-> **Example:** New work item and NP ballot
+### New work item and NP ballot
+
 > ISO/TC 204 resolves to create the following Work Item and send it to NP ballot:
 > | Ref                 | Title              |
 > |---------------------|--------------------|
@@ -22,19 +24,22 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 
 > **Note:** The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
 
-> **Example:** NP ballot for existing PWI
+### NP ballot for existing PWI
+
 > ISO/TC 204 resolves to send the following Preliminary Work Item to NP ballot:
 > | Ref                 | Title              |
 > |---------------------|--------------------|
 > | `<document number>` | `<document title>` |
 
-> **Example:** Withdraw an existing PWI
+### Withdraw an existing PWI
+
 > ISO/TC 204 resolves to delete the following Preliminary Work Item:
 > | Ref                 | Title              |
 > |---------------------|--------------------|
 > | `<document number>` | `<document title>` |
 
-> **Example:** Start an amendment to a published document
+### Start an amendment to a published document
+
 > [ISO/TC 204 notes: `<any justification>`]
 >
 > ISO/TC 204 resolves to create an amendment fpr the following document:
@@ -49,7 +54,8 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 > - Timeframe: `<timeframe>`
 > - Project leader: `<project leader>` (`<member body>`)
 
-> **Example:** Start an update to a published document
+### Start an update to a published document
+
 > [ISO/TC 204 notes: `<any of the following or similar justification>`
 >
 > - the result of the systematic review of `<document number>` (cf. N `<N number of the results document>`)
@@ -71,7 +77,8 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 > - Timeframe: `<timeframe>`
 > - Project leader: `<project leader>` (`<member body>`)
 
-> **Example:** Reaffirm a published document
+### Reaffirm a published document
+
 > ISO/TC 204 notes:
 > - the result of the systematic review of `<document number>` (cf. N `<N number of the results document>`)
 >
@@ -80,7 +87,8 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 > |---------------------|--------------------|
 > | `<document number>` | `<document title>` |
 
-> **Example:** Withdrawing a document
+### Withdrawing a document
+
 > ISO/TC 204 notes: `<the justification>`
 >
 > ISO/TC 204 resolves to ask ISO/CS to launch a withdrawal ballot for the following documents:
@@ -90,16 +98,19 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 
 ## Other resolutions
 
-> **Example:** Establish a liaison officer
+### Establish a liaison officer
+
 > ISO/TC 204 resolves to appoint `<liaison officer>` (`<member body>`) as its liaison officer to `<liaison group number>` `<liaison group title>`.
 
-> **Example:** Change name of WG
+### Change name of WG
+
 > ISO/TC 204 resolves to change the title of its WG `<WG number>` as follows:
 > | Old Title | `<WG number>`  |
 > |-----------|----------------|
 > | New Title | `<WG title>`   |
 
-> **Example:** Re-appoint convenors
+### Re-appoint convenors
+
 > ISO/TC 204 notes:
 > - the requirements of the ISO/IEC directives concerning the appointment of working group convenors;
 > - the endorsement and recommendation of each respective national standardisation bodies for the relevant convenors listed below;
