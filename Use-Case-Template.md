@@ -1,6 +1,6 @@
 The following can be used as a starting point for defining a use case.
 
-** Sample USE CASE TEMPLATE**   
+**Sample USE CASE TEMPLATE**   
 
 | Field                | Value                                            |
 |-------------------------------------------------|--------------------------------------------|
