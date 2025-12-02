@@ -47,7 +47,7 @@ FRAME *European Intelligent Transport Systems (ITS) Framework Architecture*, loc
 
 ### Terms and definitions
 
-For the purposes of this document, the terms and definitions given in ISO 14812 apply.
+For the purposes of this document, the terms and definitions given in ISO/IEC 24765 and ISO 14812 apply.
 
 ### General
 
@@ -88,13 +88,15 @@ Every ITS standards that addresses an ITS service should clearly identify the se
 
 #### Following approved terminology
 
-In order to minimize confusion, all ISO documents should be based on a common set of defined terms, as provided in [ISO/IEC 24765](https://www.iso.org/standard/71952.html) and [ISO 14812](https://www.iso.org/obp/ui/en/#iso:std:iso:ts:14812).
+In order to minimize confusion, all ISO documents **should** be based on a common set of defined terms, as provided in [ISO/IEC 24765](https://www.iso.org/standard/71952.html) and [ISO 14812](https://www.iso.org/obp/ui/en/#iso:std:iso:ts:14812).
+
+Consistently using these definitions reinforce their meaning to users while also minimizing confusion among readers. It also enables the production of consistent ontologies and data models to minimize interoperability among computer applications. Any concerns about the terms contained in ISO 14812 should be brought to the attention of ISO/TC 204 WG 1. Standards may define their own terms to extend this base vocabulary, but if the terms are intended for general usage throughout ITS, they should be submitted for inclusion into ISO 14812.
 
 #### Defining your use case
 
 It is important to define the user needs addressed by a document and the importance of explaining the purpose of this material to the reader. User needs can be derived from an appropriate combination of the following tools*
 
-- Use case template
+- Use case template 
 - Use case diagrams
 - User need analysis
 
