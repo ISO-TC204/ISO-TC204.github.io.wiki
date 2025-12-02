@@ -94,11 +94,13 @@ Consistently using these definitions reinforce their meaning to users while also
 
 #### Defining your use case
 
-It is important to define the user needs addressed by a document and the importance of explaining the purpose of this material to the reader. User needs can be derived from an appropriate combination of the following tools*
+It is important to define the user needs addressed by a document and the importance of explaining the purpose of this material to the reader. User needs can be derived from an appropriate combination of the following tools:
 
 - [Use Case Template](https://github.com/ISO-TC204/ISO-TC204.github.io/wiki/Use-Case-Template) 
 - Use case diagrams
 - User need analysis
+
+Documenting the use case provides important context to the document in a format that can easily be parsed and understood by readers.
 
 #### Documenting the reference architecture
 
