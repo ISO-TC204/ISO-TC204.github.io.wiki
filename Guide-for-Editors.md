@@ -96,7 +96,7 @@ Consistently using these definitions reinforce their meaning to users while also
 
 It is important to define the user needs addressed by a document and the importance of explaining the purpose of this material to the reader. User needs can be derived from an appropriate combination of the following tools*
 
-- [Use Case Template](Use Case Template.md) 
+- [Use Case Template](https://github.com/ISO-TC204/ISO-TC204.github.io/wiki/Use-Case-Template) 
 - Use case diagrams
 - User need analysis
 
