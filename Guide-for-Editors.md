@@ -72,7 +72,7 @@ Editor's should be aware that there are several standards development organizati
 
 #### Scope and its implications
 
-Every ISO document should address a real-world need and clearly explains its goal. The scope statement should explain how the reader will be able to derive value from the document. This information is posted online and is the main information that a reader sees when deciding whether to purchase the document.
+Every ISO document should address a real-world need and clearly explains its goal. The scope statement should explain how the reader will be able to derive value from the document. **This information is posted online and is the main information that a reader sees when deciding whether to purchase the document.** As such, this text should concisely explain the purpose of the document to the extent that it will allow a prospective reader to determine if the document is worth purchasing.
 
 #### Document outline
 
