@@ -99,6 +99,7 @@ It is important to define the user needs addressed by a document and the importa
 - [Use Case Template](https://github.com/ISO-TC204/ISO-TC204.github.io/wiki/Use-Case-Template) 
 - Use case diagrams
 <img width="500" height="449" alt="UseCase" src="https://github.com/user-attachments/assets/93e235e0-fc71-4309-a465-29945d4d63b0" />
+
 - User need analysis
 
 Documenting the use case provides important context to the document in a format that can easily be parsed and understood by readers.
