@@ -92,6 +92,8 @@ In order to minimize confusion, all ISO documents **should** be based on a commo
 
 Consistently using these definitions reinforce their meaning to users while also minimizing confusion among readers. It also enables the production of consistent ontologies and data models to minimize interoperability among computer applications. Any concerns about the terms contained in ISO 14812 should be brought to the attention of ISO/TC 204 WG 1. Standards may define their own terms to extend this base vocabulary, but if the terms are intended for general usage throughout ITS, they should be submitted for inclusion into ISO 14812.
 
+Any new terms should be defined using a concept model as explained in ISO 704.
+
 #### Defining your use case
 
 It is important to define the user needs addressed by a document and the importance of explaining the purpose of this material to the reader. User needs can be derived from an appropriate combination of the following tools:
