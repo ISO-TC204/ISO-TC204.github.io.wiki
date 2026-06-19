@@ -14,6 +14,7 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 > | `<document number>` | `<document title>` |
 
 > **Note:** The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
+> **Note:** Project leader and other details are not needed for a PWI.
 
 ### New work item and NP ballot
 
@@ -23,6 +24,7 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 > | `<document number>` | `<document title>` |
 
 > **Note:** The document number is left blank if it is unknown (e.g., a new work item that is not part of an existing series). The resolution may request a number in such instances.
+> **Note:** Project leader and other details are not needed for the NP resolution, they are defined on the Form 4.
 
 ### NP ballot for existing PWI
 
@@ -30,6 +32,8 @@ Most resolutions within ISO/TC 204 are proposed by WG convenors in order to laun
 > | Ref                 | Title              |
 > |---------------------|--------------------|
 > | `<document number>` | `<document title>` |
+
+> **Note:** Project leader and other details are not needed for the NP resolution, they are defined on the Form 4.
 
 ### Withdraw an existing PWI
 
